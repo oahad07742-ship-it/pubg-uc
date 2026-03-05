@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>شحن شدات PUBG</title>
+
+<style>
+
+body{
+background:#0f1624;
+font-family:Arial;
+color:white;
+margin:0;
+text-align:center;
+}
+
+.header{
+background:#1a2238;
+padding:15px;
+font-size:22px;
+font-weight:bold;
+}
+
+.container{
+width:90%;
+max-width:900px;
+margin:auto;
+}
+
+input{
+width:80%;
+padding:12px;
+border-radius:8px;
+border:none;
+margin:20px 0;
+font-size:16px;
+}
+
+.uc-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+
+.uc-box{
+background:#1e2a47;
+padding:15px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.uc-box:hover{
+transform:scale(1.05);
+}
+
+.uc-box h3{
+margin:5px 0;
+}
+
+button{
+background:#ffb300;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#ffc107;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+شحن شدات PUBG
+</div>
+
+<div class="container">
+
+<input type="text" placeholder="ادخل ID اللاعب">
+
+<div class="uc-grid">
+
+<div class="uc-box">
+<h3>60 UC</h3>
+<p>1$</p>
+<button onclick="buy('60 UC')">شراء</button>
+</div>
+
+<div class="uc-box">
+<h3>325 UC</h3>
+<p>5$</p>
+<button onclick="buy('325 UC')">شراء</button>
+</div>
+
+<div class="uc-box">
+<h3>660 UC</h3>
+<p>10$</p>
+<button onclick="buy('660 UC')">شراء</button>
+</div>
+
+<div class="uc-box">
+<h3>1800 UC</h3>
+<p>25$</p>
+<button onclick="buy('1800 UC')">شراء</button>
+</div>
+
+<div class="uc-box">
+<h3>3850 UC</h3>
+<p>50$</p>
+<button onclick="buy('3850 UC')">شراء</button>
+</div>
+
+<div class="uc-box">
+<h3>8100 UC</h3>
+<p>100$</p>
+<button onclick="buy('8100 UC')">شراء</button>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function buy(uc){
+alert("تمت محاكاة شراء "+uc)
+}
+</script>
+
+</body>
+</html>
